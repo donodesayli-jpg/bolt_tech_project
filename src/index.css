@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-ink font-body antialiased;
+}
+
+.btn-solid {
+  @apply inline-flex items-center justify-center gap-2 rounded-md border-2 border-ink bg-saffron px-6 py-3 font-heading font-bold text-ink shadow-hard transition-transform duration-150;
+}
+
+.btn-solid:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 #1B1F3B;
+}
+
+.card-poster {
+  @apply rounded-lg border-2 border-ink bg-white shadow-hard transition-transform duration-150;
+}
+
+.card-poster:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 7px 7px 0 #1B1F3B;
+}
+
+.sticker {
+  @apply inline-block rounded-md border-2 border-ink px-4 py-1.5 font-heading font-bold shadow-hard-sm;
+}
+
+.dotted-divider {
+  @apply border-t-2 border-dotted border-ink/30;
+}
